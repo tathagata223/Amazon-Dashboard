@@ -68,7 +68,7 @@ The following measures can be calculated in Excel using the dataset:
 
 
 
-`![Amazon India Sales Dashboard](Screenshots/Amazon India Dashboard.png)`
+`![Amazon India Sales Dashboard](Screenshots/Amazon%20India%20Dashboard.png)`
 
 ## 6. Key findings
 
